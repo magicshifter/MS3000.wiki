@@ -108,4 +108,4 @@ We have made it possible and encourage the development of new firmwares for the 
 ## FAQ ##
 
 ### It is off all the time! ###
-If it's off all the time please connect it to USB to charge the battery for at least 30minutes :) If that does not help the battery might be dead or (more likely) disconnected. Open the case to see for your self. If it is a bad connection in the LiPo please contact us! Be carefull when reassembling the case don't tighten the scfrews too much or you will break the delicate screwthread!
+If it's off all the time please connect it to USB to charge the battery for at least 30minutes :) If that does not help the battery might be dead or (more likely) disconnected. Open the case to see for your self. If it is a bad connection in the LiPo please contact us! Be carefull when reassembling the case don't tighten the screws too much otherwise you will break the delicate screwthread!
