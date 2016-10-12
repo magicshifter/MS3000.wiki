@@ -3,7 +3,7 @@ It's easy to update the firmware of your MagicShifter 3000 to the latest version
 
 ## Step 1 - Download esptool
 
-To upload the firmware you need the esptool-ck that does all the communication with the ESP8266 bootloader. Get the [precompiled binaries (available for Linux, OSX and Windows)](https://github.com/igrr/esptool-ck/releases) 
+To upload the firmware you need the esptool-ck that does all the communication with the ESP8266 bootloader. Get the [precompiled binaries (available for Linux, OSX and Windows)](https://github.com/igrr/esptool-ck/releases/tag/0.4.9) 
 for your system. Extract the esptool (on windows it's called 'esptool.exe' and on linux and osx it's called 'esptool') and put it into a new folder called 'MS3000' in your home directory.
 
 ## Step 2 - Download the MagicShifter 3000 firmware
