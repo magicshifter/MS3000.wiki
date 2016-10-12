@@ -103,3 +103,9 @@ If you honestly think that it's a problem with the hardware and not just a softw
 ### Custom Firmware for the MagicShifter3000
 
 We have made it possible and encourage the development of new firmwares for the MagicShifter3000.  If you're interested in the Firmware, start here:  (MS3000 Firmware Master project)[https://github.com/magicshifter/MS3000] .. and don't forget to read all the README.md's!
+
+
+## FAQ ##
+
+### It is off all the time! ###
+If it's off all the time please connect it to USB to charge the battery for at least 30minutes :) If that does not help the battery might be dead or (more likely) disconnected. Open the case to see for your self. If it is a bad connection in the LiPo please contact us!
