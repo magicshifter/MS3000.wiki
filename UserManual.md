@@ -51,6 +51,7 @@ Here you will find a collection of details about your MagicShifter3000 - the sys
 Your MagicShifter3000 is a programmable light-show - put it in this Mode, and you can set whatever colors you wish by sending a base64 encoded string to the Web Interface/API. You could write a script and use it to display an animation or visualize some sound or sensor-data from your computer or smartphone. (See the URL's listed below. ```admin.html``` has some additional examples.)
 ### Beat Detector (LED 6, )
 Your MagicShifter3000 also has a handy Accelerometer sensor package onboard - in this Mode, you can scroll through a range of sensitivities and use your MagicShifter3000 to respond to vibrations.  Place it on a speaker at a party, or use it as a motion-sensor/intruder alert in your cubicle .. 
+Long-press A/Top or B/Bottom button for additional experimental visualisations.
  
 ### MagicShifter3000 WiFi Mode, and Accessing the Web Interface
 
@@ -82,6 +83,10 @@ The MagicShifter3000 exposes a fair bit of useful data to the outside world - we
 * [http://192.168.4.1/wifi/preferred - which WiFi the MagicShifter3000 will try to join on boot] (http://192.168.4.1/wifi/preferred)
 * [http://192.168.4.1/listwlans - List of WiFi networks that the MagicShifter3000 has discovered](http://192.168.4.1/listwlans)
 * [http://192.168.4.1/mode?m=1 - get and set the MagicShifter3000 mode remotely e.g. m=1 sets Mode 1](http://192.168.4.1/mode?m=1)
+[http://192.168.127.158/leds?b=&lt;base64encodedstring&gt; - Set LEDs in remote mode with base64 encoded string.](http://192.168.127.158/leds?b=//8AAP93AAD/IgAA/wAAAP8AAAD/AAAA/wBmAP8A/wD/AGYA/wAAAP8AAAD/AAAA/wAAAP8AACL/AAB3/wAA/w==)
++  Above example will set 3 leads each for red, green and blue.
++  Format of 64 byte long base64 decoded string is 16 quadruple of bytes in the order Brightness,Blue,Green and Red. The last quadruple of bytes controls the LED next to micro USB port.
++  Another interpretation of the string to send would be: ```base64encode(reverse([r,g,b,v]*16))```
 
 ### Power-saving Settings
 
@@ -93,6 +98,20 @@ Note that you can adjust these settings according to your needs in the System Va
 ### Sensor-Package Errors on Startup
 
 It can sometimes occur that the MagicShifter3000 Sensor package will not have enough data to calibrate itself on startup - in this circumstance, which is not critical, but nevertheless important, the MagicShifter3000 LED's will blink a long-red Dash sequence, to alert you that the sensors are not calibrated. This only happens sometimes when you upload a new firmware. Turn the MagicShifter3000 off and on again to reset the sensor package if the long-red Dash sequence occurs.  If this condition persists, please contact us for further assistance.
+
+### Battery-level-Bar and voltage calibration
+
+Notice the green/red bar when you switch off your MagicShifter3000? This is your battery-charge indicator. Green is good while only few red LEDs mean you should think about charging.
+
+We don't want to switch our MagicShifter3000 off though, so you can also display the battery-charge-indicator-bar by changing to the Values-Mode (4th blue pixel) and long-pressing A/Top-button.
+
+To calibrate the indicator, so a full bar always means full battery, do the following:
+
+1. charge your MagicShifter3000 via USB until full
+2. keep it connected and charging via USB
+3. select Values-Mode
+4. select 8th (last) screen of Values-Mode by pressing the B/Bottom-button 7times or the A/Top-botton once. Text should read "CALIB"
+5. Long-press the B/Bottom-button. Calibration-indicator should switch from red to green.
 
 ### Contacting the MagicShifter3000 team
 
