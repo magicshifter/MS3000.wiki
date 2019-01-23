@@ -129,5 +129,5 @@ We have made it possible and encourage the development of new firmwares for the 
 ### It is off all the time! ###
 If it's off all the time please connect it to USB to charge the battery for at least 30minutes :) If that does not help the battery might be dead or (more likely) disconnected. Open the case to see for your self. If it is a bad connection in the LiPo please contact us! Be carefull when reassembling the case don't tighten the screws too much otherwise you will break the delicate screwthread!
 
-### What tyoes of screws are used in the cases (V1-V220) ###
+### What type of screws are used in the cases (vese ver. V1-V220) ###
 M2, 12mm
